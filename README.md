@@ -83,6 +83,6 @@ xUnit · Moq · OpenTelemetry
 
 ## Connect with Me
 
-[<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="40" alt="LinkedIn"/>](https://www.linkedin.com/in/alphan-alg%C3%BCl-31502b266/)
-
-📫 **Email:** alphan.algul@alumni.metu.edu.tr
+- [LinkedIn](https://www.linkedin.com/in/alphan-alg%C3%BCl-31502b266/)
+- [Kariyer.net](https://www.kariyer.net/ozgecmis/aa3mcmqa8g)
+- 📫 **Email:** [alphan.algul@alumni.metu.edu.tr](mailto:alphan.algul@alumni.metu.edu.tr)

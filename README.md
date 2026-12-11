@@ -28,7 +28,7 @@ My primary interests include full-stack development, artificial intelligence and
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="Bootstrap" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" alt="React.js" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" height="40" alt="jQuery" />
-  <img src="[https://api.iconify.design/simple-icons/ejs.svg?color=%23B4CA65](https://img.icons8.com/color/1200/ejs.jpg)" height="40" alt="EJS" />
+  <img src="https://api.iconify.design/simple-icons/ejs.svg?color=%23B4CA65" height="40" alt="EJS" />
 </p>
 
 ### Backend Development and Databases
